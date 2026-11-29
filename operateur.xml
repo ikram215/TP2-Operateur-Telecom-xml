@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE operateur SYSTEM "operateur.dtd" >
+<operateur>
+    <client code="C1" nom="Mohammed">
+        <abonnement numero="1111" type="GSM" dateAb="2012-06-11">
+            <facture num="322" dateFact="2023-01-15" montant="4300" reglee="NON"/>
+            <facture num="323" dateFact="2023-02-15" montant="4300" reglee="OUI"/>
+            <facture num="324" dateFact="2023-03-15" montant="4300" reglee="OUI"/>
+        </abonnement>
+        <abonnement numero="1112" type="ADSL" dateAb="2013-06-11">
+            <facture num="325" dateFact="2023-01-15" montant="4300" reglee="OUI"/>
+            <facture num="326" dateFact="2023-02-15" montant="4300" reglee="OUI"/>
+        </abonnement>
+    </client>
+    <client code="C2" nom="imane">
+        <abonnement numero="1113" type="GSM" dateAb="2014-06-11">
+            <facture num="327" dateFact="2023-01-15" montant="4300" reglee="OUI"/>
+            <facture num="328" dateFact="2023-02-15" montant="4300" reglee="OUI"/>
+        </abonnement>
+        <abonnement numero="1114" type="ADSL" dateAb="2015-06-11">
+            <facture num="329" dateFact="2023-01-15" montant="4300" reglee="OUI"/>
+            <facture num="330" dateFact="2023-02-15" montant="4300" reglee="OUI"/>
+        </abonnement>
+    </client>
+</operateur>
