@@ -7,7 +7,7 @@
         <h2>Liste des clients</h2>
 
         <ul>
-          <xsl:for-each select="operateur/client[@code='C1']">
+          <xsl:for-each select="operateur/client">
             <li>Nom du client : <xsl:value-of select="@nom"/></li>
 
             <table width="90%" border="1">
